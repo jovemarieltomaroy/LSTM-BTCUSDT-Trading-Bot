@@ -40,7 +40,7 @@ Run `node test.js` using Node.js 18+ to repeat the automated checks. The include
 The browser dashboard was tested with Live Binance selected, a 1-second candle interval, 100 requested candles, a 20-candle lookback, a 20-step forecast and a ±0.05% signal threshold. All orders used dummy funds only.
 
 #### 1A. Initial dummy account
-![Initial dummy account](screenshots/01-initial.png)
+![Initial dummy account](01-initial.png)
 
 The stopped bot displayed 10,000.00 USDT, 0 BTC, 10,000.00 USDT equity and zero net PnL.
 
