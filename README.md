@@ -45,12 +45,12 @@ The browser dashboard was tested with Live Binance selected, a 1-second candle i
 The stopped bot displayed 10,000.00 USDT, 0 BTC, 10,000.00 USDT equity and zero net PnL.
 
 #### 1B. Updated dummy account
-![Updated dummy account](screenshots/01-updated.png)
+![Updated dummy account](01-updated.png)
 
 After the bot executed simulated trades, the running dashboard showed 10,005.72 USDT, 0 BTC and a positive net PnL of 5.72 USDT (0.0572% of starting capital). The position was holding cash. The forecast change of −0.03296% was inside the threshold band, and the bot displayed HOLD.
 
 #### 2. Simulated trade execution log
-![Trade execution log](screenshots/02-trades.png)
+![Trade execution log](02-trades.png)
 
 Selected orders from the visible trade log (local time):
 
@@ -64,12 +64,12 @@ Selected orders from the visible trade log (local time):
 The BUY orders exceeded the positive threshold and used 25% of remaining cash. The SELL order crossed the negative threshold and liquidated the held BTC. At the latest visible order, marked-to-market equity was 10,009.45 USDT, corresponding to net PnL of 9.45 USDT (0.0945%). This is an observed snapshot, not a final realized return.
 
 #### 3A. LSTM forecast chart
-![LSTM forecast chart](screenshots/03-forecast.png)
+![LSTM forecast chart](03-forecast.png)
 
 The chart shows a last close of 43,972.25 USDT and a 20-step forecast of 44,127.27 USDT, corresponding to an expected increase of 0.35255%. The displayed one-step prediction check covered 100 candles: LSTM MAPE was 0.01248%, compared with 0.00905% for the repeat-last-close baseline. The LSTM had a higher error than the baseline in this snapshot; the low absolute error does not establish superior predictive performance or profitability.
 
 #### 3B. Live LSTM cell and unrolled network visualizations
-![Live LSTM cell and unrolled network](screenshots/03-network.png)
+![Live LSTM cell and unrolled network](03-network.png)
 
 The live cell displays the input, forget, input and output gates, candidate state, cell state, hidden state and prediction. The captured forget gate is 0.900, input gate is 1.000, candidate is 1.000, output gate is 0.734, cell state is 2.490 and hidden state is 0.724. The unrolled view displays sequential cells and their hidden and cell states, illustrating how information flows across time steps. The chart and network panels are documented in separate screenshots rather than a single simultaneous capture.
 
@@ -79,5 +79,3 @@ The captured browser run demonstrates initial and updated account state, automat
 ## Limitations
 The small LSTM is not a reliable market predictor; random initialization and market noise affect forecasts. The simulation ignores transaction fees, liquidity and slippage. Browser timers and public endpoint availability affect data updates. The network diagram is a simplified visualization. This is not financial advice.
 
-## Submission
-Create a public GitHub repository, upload all project files including real screenshots and updated README, verify embedded images render, then submit the public repository URL on MOLE (course 9867, section 2). The ZIP alone is not the required final submission.
